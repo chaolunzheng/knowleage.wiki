@@ -10,8 +10,7 @@ Webhook模式的主要优点是，当你的应用在等待变化时，无需周�
 不使用Webhook：
 ![](https://img-blog.csdn.net/20180204222850032?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvc3RhcnRlcl9fX19f/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 不使用Webhooks
-使用Webhook：
-这里写图片描述
+![](https://img-blog.csdn.net/20180204222827521?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvc3RhcnRlcl9fX19f/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
 二、使用Webhook
 消费一个webhook是为webhook准备一个URL，用于webhook发送请求。这些通常由后台页面和或者API完成。这就意味你的应用要设置一个通过公网可以访问的URL。
